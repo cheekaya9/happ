@@ -1,8 +1,8 @@
 {
-  "js/05-auth.js": "846831fc621307a0446cbdc411b51f665ccb6462c4de2dfa2fe3706018d68f37",
-  "js/09-page-login.js": "a1af3ee33d34527fc0872bc506a04fb8ae71057145d5ad3740b64b29ec1129ce",
-  "js/01-config.js": "145d6ad5ab27c9ee45f4ecbe5806d890750a1a53added31f57f0a6798855e041",
-  "js/04-supabase-service.js": "af5405f25a1e288db10a99c0c427b393f98999c16e50129b9061f77c35cee359",
+  "js/05-auth.js": "120fe6c39bdde01238d481e80193639ce42b6d2b5eba52aa8bf8948c6766f64e",
+  "js/09-page-login.js": "1f7d4e9b4ee49206118517b0ea55261150cbe8dd15a3aa7abb31e1322c709baa",
+  "js/01-config.js": "9dfe56cfcbaee93c0c34d4d355bf8bcb76c8d8312daccb6db8d569643321253c",
+  "js/04-supabase-service.js": "be8862c2408d2bce86b0b8eea0d632a1e2fd791dc507516057a21f39ee270b4f",
   "supabase/00_full_setup.sql": "1fcea31f32f80feced2e2a8c6a427584f20c26b6e9d1d074631b2d0f9ec9f63f",
   "supabase/functions/admin-users/index.ts": "76fcb123c960b612eab8c1717dd8d9a9798f631041d2c23db49b2aa30ebbdf3d",
   "supabase/functions/device-poll/index.ts": "ffbe42c79f5f1d54bd88120bec621fc2bca0907bf097eda2f33b8b698b203df9",
