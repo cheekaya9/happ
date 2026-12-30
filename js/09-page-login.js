@@ -20,8 +20,8 @@
 
       <div class="w-full max-w-md bg-bg-surface p-6 sm:p-8 rounded-2xl shadow-xl shadow-black/10 dark:shadow-black/50 border border-border-subtle relative z-10 animate-fadeIn">
         <div class="flex flex-col items-center mb-7">
-          <div class="bg-primary/15 border border-primary/25 p-3.5 rounded-2xl mb-3.5">
-            ${icon('truck', 'w-9 h-9 text-primary')}
+          <div class="mb-3.5">
+            <img src="./icons/icon.svg" alt="HaLak" width="64" height="64" class="w-16 h-16 rounded-2xl">
           </div>
           <h1 class="text-2xl font-extrabold text-text-main mb-1">HaLak</h1>
           <p id="login-subtitle" class="text-text-muted text-sm">سجل دخولك لمتابعة شحناتك</p>
