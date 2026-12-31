@@ -1,5 +1,5 @@
 /* Service Worker for HaLak — Network-First Live Updates, Offline Fallback & Push */
-const CACHE_NAME = 'halak-pwa-v20261389';
+const CACHE_NAME = 'halak-pwa-v20261390';
 
 const APP_SHELL = [
   './',
